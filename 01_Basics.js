@@ -1,6 +1,7 @@
 console.log("Hello, World!");
 let a=10
 console.log(a);
+
 //console.log(ProcessingInstruction.platform);
 /*
 //following function describes merging of two sorted arrays
@@ -32,4 +33,6 @@ function mergeSortedArrays(arr1, arr2) {
    console.log(x)
    var raj = "Raj";
    console.log(raj);
+   var x=8;
+    console.log(x);
    
